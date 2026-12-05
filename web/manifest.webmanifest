@@ -1,7 +1,7 @@
 {
-  "name": "መዝገብ ፕሮ • ShopLedger",
-  "short_name": "መዝገብ ፕሮ",
-  "description": "Offline-first Ethiopian Shop, Stock, Credit & Profit Manager",
+  "name": "ወጪ መዝገብ • ExpenseLedger",
+  "short_name": "ወጪ መዝገብ",
+  "description": "Offline-first Ethiopian Expense Tracker with Amharic/English, Ethiopian Calendar & Budgets",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F6F7F2",
